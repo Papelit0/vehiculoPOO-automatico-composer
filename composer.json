@@ -1,0 +1,11 @@
+{
+    "name": "aprendiz/vehiculo-automatico",
+    "description": "Prueba de automatizacion con composer",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "require": {}
+}
